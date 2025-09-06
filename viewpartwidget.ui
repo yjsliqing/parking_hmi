@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>ViewPartWidget</class>
+ <widget class="QWidget" name="ViewPartWidget">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1440</width>
+    <height>780</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true"/>
+  </property>
+  <widget class="QPushButton" name="mp_exit_btn_">
+   <property name="geometry">
+    <rect>
+     <x>48</x>
+     <y>48</y>
+     <width>92</width>
+     <height>92</height>
+    </rect>
+   </property>
+   <property name="focusPolicy">
+    <enum>Qt::NoFocus</enum>
+   </property>
+   <property name="styleSheet">
+    <string notr="true"/>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="mp_set_btn_">
+   <property name="geometry">
+    <rect>
+     <x>1300</x>
+     <y>48</y>
+     <width>92</width>
+     <height>92</height>
+    </rect>
+   </property>
+   <property name="focusPolicy">
+    <enum>Qt::NoFocus</enum>
+   </property>
+   <property name="styleSheet">
+    <string notr="true"/>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QLabel" name="mp_view_type_">
+   <property name="geometry">
+    <rect>
+     <x>560</x>
+     <y>0</y>
+     <width>320</width>
+     <height>90</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true"/>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="mp_notify_btn_">
+   <property name="geometry">
+    <rect>
+     <x>1168</x>
+     <y>48</y>
+     <width>92</width>
+     <height>92</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-color:transparent;
+border:none;</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QLabel" name="mp_view_type_txt">
+   <property name="geometry">
+    <rect>
+     <x>560</x>
+     <y>0</y>
+     <width>320</width>
+     <height>90</height>
+    </rect>
+   </property>
+   <property name="layoutDirection">
+    <enum>Qt::LeftToRight</enum>
+   </property>
+   <property name="styleSheet">
+    <string notr="true"/>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_direc">
+   <property name="geometry">
+    <rect>
+     <x>660</x>
+     <y>330</y>
+     <width>120</width>
+     <height>120</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="mp_notify_btn_mute">
+   <property name="geometry">
+    <rect>
+     <x>1168</x>
+     <y>48</y>
+     <width>92</width>
+     <height>92</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-color:transparent;
+border:none;</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QLabel" name="lab_self_tips">
+   <property name="geometry">
+    <rect>
+     <x>298</x>
+     <y>47</y>
+     <width>856</width>
+     <height>117</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">color:white;
+font-size:30px;</string>
+   </property>
+   <property name="text">
+    <string>拖动方框摆放位置，双击切换车位类型，旋转按键调整角度</string>
+   </property>
+  </widget>
+  <widget class="SlideButton" name="btn_slide">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>10</y>
+     <width>1440</width>
+     <height>780</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-color: rgba(0, 0, 0, 0); /* 透明背景 */  
+    border: none; /* 无边框 */
+	outline:none;   </string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+   <property name="checkable">
+    <bool>false</bool>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="mp_apa_to_avm">
+   <property name="geometry">
+    <rect>
+     <x>1168</x>
+     <y>48</y>
+     <width>92</width>
+     <height>92</height>
+    </rect>
+   </property>
+   <property name="focusPolicy">
+    <enum>Qt::NoFocus</enum>
+   </property>
+   <property name="styleSheet">
+    <string notr="true"/>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QLabel" name="lab_warn_base">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>690</y>
+     <width>1440</width>
+     <height>64</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QLabel" name="lab_warn_icon">
+   <property name="geometry">
+    <rect>
+     <x>342</x>
+     <y>684</y>
+     <width>56</width>
+     <height>56</height>
+    </rect>
+   </property>
+   <property name="sizePolicy">
+    <sizepolicy hsizetype="Minimum" vsizetype="Minimum">
+     <horstretch>56</horstretch>
+     <verstretch>56</verstretch>
+    </sizepolicy>
+   </property>
+   <property name="minimumSize">
+    <size>
+     <width>56</width>
+     <height>56</height>
+    </size>
+   </property>
+   <property name="maximumSize">
+    <size>
+     <width>56</width>
+     <height>56</height>
+    </size>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">border-image: url(:/pngs/warnning.png);</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QLabel" name="lab_warn_str">
+   <property name="geometry">
+    <rect>
+     <x>270</x>
+     <y>690</y>
+     <width>961</width>
+     <height>64</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>请注意观察周边环境</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignCenter</set>
+   </property>
+  </widget>
+  <zorder>lab_warn_base</zorder>
+  <zorder>btn_slide</zorder>
+  <zorder>mp_exit_btn_</zorder>
+  <zorder>mp_set_btn_</zorder>
+  <zorder>mp_view_type_</zorder>
+  <zorder>mp_notify_btn_</zorder>
+  <zorder>mp_view_type_txt</zorder>
+  <zorder>label_direc</zorder>
+  <zorder>mp_notify_btn_mute</zorder>
+  <zorder>lab_self_tips</zorder>
+  <zorder>mp_apa_to_avm</zorder>
+  <zorder></zorder>
+  <zorder>lab_warn_str</zorder>
+  <zorder>lab_warn_icon</zorder>
+ </widget>
+ <customwidgets>
+  <customwidget>
+   <class>SlideButton</class>
+   <extends>QPushButton</extends>
+   <header>slidebutton.h</header>
+  </customwidget>
+ </customwidgets>
+ <resources/>
+ <connections/>
+</ui>

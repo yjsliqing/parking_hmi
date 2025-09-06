@@ -1,0 +1,340 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>apa_setting</class>
+ <widget class="QWidget" name="apa_setting">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>2560</width>
+    <height>1440</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <widget class="QPushButton" name="btn_apa_setting_back">
+   <property name="geometry">
+    <rect>
+     <x>86</x>
+     <y>75</y>
+     <width>19</width>
+     <height>38</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_apa_setting_base">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>2560</width>
+     <height>1440</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_apa_setting_title">
+   <property name="geometry">
+    <rect>
+     <x>150</x>
+     <y>70</y>
+     <width>200</width>
+     <height>48</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Settings</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set>
+   </property>
+   <property name="wordWrap">
+    <bool>true</bool>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_apa_setting_help">
+   <property name="geometry">
+    <rect>
+     <x>501</x>
+     <y>191</y>
+     <width>48</width>
+     <height>48</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_classic_theme_base">
+   <property name="geometry">
+    <rect>
+     <x>60</x>
+     <y>815</y>
+     <width>926</width>
+     <height>240</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_classic_theme">
+   <property name="geometry">
+    <rect>
+     <x>60</x>
+     <y>815</y>
+     <width>926</width>
+     <height>240</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+   <property name="checkable">
+    <bool>false</bool>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_classic_theme_context">
+   <property name="geometry">
+    <rect>
+     <x>94</x>
+     <y>858</y>
+     <width>450</width>
+     <height>46</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Classic theme</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set>
+   </property>
+   <property name="wordWrap">
+    <bool>true</bool>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_disclaimer_base">
+   <property name="geometry">
+    <rect>
+     <x>60</x>
+     <y>267</y>
+     <width>926</width>
+     <height>200</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_disclaimer">
+   <property name="geometry">
+    <rect>
+     <x>108</x>
+     <y>339</y>
+     <width>96</width>
+     <height>56</height>
+    </rect>
+   </property>
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_disclaimer_context">
+   <property name="geometry">
+    <rect>
+     <x>252</x>
+     <y>320</y>
+     <width>441</width>
+     <height>94</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Disclaimer</string>
+   </property>
+   <property name="wordWrap">
+    <bool>true</bool>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_apa_setting_help_text">
+   <property name="geometry">
+    <rect>
+     <x>565</x>
+     <y>191</y>
+     <width>421</width>
+     <height>46</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Parking Tutorial</string>
+   </property>
+   <property name="wordWrap">
+    <bool>true</bool>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_parking_text">
+   <property name="geometry">
+    <rect>
+     <x>60</x>
+     <y>191</y>
+     <width>350</width>
+     <height>46</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Parking</string>
+   </property>
+   <property name="wordWrap">
+    <bool>true</bool>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_in_use_text">
+   <property name="geometry">
+    <rect>
+     <x>95</x>
+     <y>956</y>
+     <width>254</width>
+     <height>56</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>In use</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignCenter</set>
+   </property>
+   <property name="wordWrap">
+    <bool>true</bool>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_theme_text">
+   <property name="geometry">
+    <rect>
+     <x>60</x>
+     <y>750</y>
+     <width>150</width>
+     <height>46</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Theme</string>
+   </property>
+   <property name="wordWrap">
+    <bool>true</bool>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_parking_speed">
+   <property name="geometry">
+    <rect>
+     <x>60</x>
+     <y>508</y>
+     <width>350</width>
+     <height>46</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Parking Speed</string>
+   </property>
+   <property name="wordWrap">
+    <bool>true</bool>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_speed_description">
+   <property name="geometry">
+    <rect>
+     <x>501</x>
+     <y>507</y>
+     <width>48</width>
+     <height>48</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_speed_description">
+   <property name="geometry">
+    <rect>
+     <x>565</x>
+     <y>507</y>
+     <width>421</width>
+     <height>46</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Speed Description</string>
+   </property>
+   <property name="wordWrap">
+    <bool>true</bool>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_speed_setting_base">
+   <property name="geometry">
+    <rect>
+     <x>60</x>
+     <y>583</y>
+     <width>926</width>
+     <height>116</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_slower">
+   <property name="geometry">
+    <rect>
+     <x>66</x>
+     <y>591</y>
+     <width>300</width>
+     <height>100</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Slower</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_moderate">
+   <property name="geometry">
+    <rect>
+     <x>373</x>
+     <y>591</y>
+     <width>300</width>
+     <height>100</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Moderate</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_faster">
+   <property name="geometry">
+    <rect>
+     <x>680</x>
+     <y>591</y>
+     <width>300</width>
+     <height>100</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Faster</string>
+   </property>
+  </widget>
+  <zorder>label_apa_setting_base</zorder>
+  <zorder>btn_apa_setting_back</zorder>
+  <zorder>label_apa_setting_title</zorder>
+  <zorder>btn_apa_setting_help</zorder>
+  <zorder>label_classic_theme_base</zorder>
+  <zorder>label_classic_theme_context</zorder>
+  <zorder>label_disclaimer_base</zorder>
+  <zorder>btn_disclaimer</zorder>
+  <zorder>label_disclaimer_context</zorder>
+  <zorder>label_apa_setting_help_text</zorder>
+  <zorder>label_parking_text</zorder>
+  <zorder>label_in_use_text</zorder>
+  <zorder>btn_classic_theme</zorder>
+  <zorder>label_theme_text</zorder>
+  <zorder>label_parking_speed</zorder>
+  <zorder>btn_speed_description</zorder>
+  <zorder>label_speed_description</zorder>
+  <zorder>label_speed_setting_base</zorder>
+  <zorder>btn_slower</zorder>
+  <zorder>btn_moderate</zorder>
+  <zorder>btn_faster</zorder>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

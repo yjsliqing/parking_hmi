@@ -1,0 +1,406 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>ApaTutorial</class>
+ <widget class="QWidget" name="ApaTutorial">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>2560</width>
+    <height>1440</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <widget class="QScrollArea" name="scrollArea">
+   <property name="geometry">
+    <rect>
+     <x>640</x>
+     <y>187</y>
+     <width>1920</width>
+     <height>1253</height>
+    </rect>
+   </property>
+   <property name="verticalScrollBarPolicy">
+    <enum>Qt::ScrollBarAlwaysOff</enum>
+   </property>
+   <property name="horizontalScrollBarPolicy">
+    <enum>Qt::ScrollBarAlwaysOff</enum>
+   </property>
+   <property name="widgetResizable">
+    <bool>false</bool>
+   </property>
+   <widget class="QWidget" name="scrollAreaWidgetContents">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>0</y>
+      <width>1920</width>
+      <height>1253</height>
+     </rect>
+    </property>
+    <widget class="QLabel" name="label">
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>0</y>
+       <width>67</width>
+       <height>17</height>
+      </rect>
+     </property>
+    </widget>
+    <zorder>label</zorder>
+    <zorder>label_highlight</zorder>
+   </widget>
+  </widget>
+  <widget class="QLabel" name="label_left_base">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>640</width>
+     <height>1440</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_back">
+   <property name="geometry">
+    <rect>
+     <x>90</x>
+     <y>78</y>
+     <width>22</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_parking_tutorial">
+   <property name="geometry">
+    <rect>
+     <x>173</x>
+     <y>68</y>
+     <width>450</width>
+     <height>55</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Parking tutorial</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_auto_parking">
+   <property name="geometry">
+    <rect>
+     <x>48</x>
+     <y>242</y>
+     <width>524</width>
+     <height>136</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
+   <attribute name="buttonGroup">
+    <string notr="true">buttonGroup_left</string>
+   </attribute>
+  </widget>
+  <widget class="QLabel" name="label_auto_parking_icon">
+   <property name="geometry">
+    <rect>
+     <x>128</x>
+     <y>288</y>
+     <width>48</width>
+     <height>48</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_auto_parking_text">
+   <property name="geometry">
+    <rect>
+     <x>212</x>
+     <y>284</y>
+     <width>350</width>
+     <height>52</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Automatic parking</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_track_reversing">
+   <property name="geometry">
+    <rect>
+     <x>48</x>
+     <y>402</y>
+     <width>524</width>
+     <height>136</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
+   <attribute name="buttonGroup">
+    <string notr="true">buttonGroup_left</string>
+   </attribute>
+  </widget>
+  <widget class="QLabel" name="label_track_reversing_icon">
+   <property name="geometry">
+    <rect>
+     <x>128</x>
+     <y>446</y>
+     <width>48</width>
+     <height>48</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_track_reversing_text">
+   <property name="geometry">
+    <rect>
+     <x>212</x>
+     <y>444</y>
+     <width>350</width>
+     <height>52</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Track reversing</string>
+   </property>
+  </widget>
+  <widget class="QWidget" name="widget_auto_parking_top" native="true">
+   <property name="geometry">
+    <rect>
+     <x>640</x>
+     <y>0</y>
+     <width>1920</width>
+     <height>187</height>
+    </rect>
+   </property>
+   <widget class="QPushButton" name="pushButton_parking_in">
+    <property name="geometry">
+     <rect>
+      <x>80</x>
+      <y>108</y>
+      <width>313</width>
+      <height>53</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Parking-in</string>
+    </property>
+    <property name="checkable">
+     <bool>true</bool>
+    </property>
+    <attribute name="buttonGroup">
+     <string notr="true">buttonGroup_auto_parking_top</string>
+    </attribute>
+   </widget>
+   <widget class="QPushButton" name="pushButton_parking_out">
+    <property name="geometry">
+     <rect>
+      <x>393</x>
+      <y>108</y>
+      <width>313</width>
+      <height>53</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Parking-out</string>
+    </property>
+    <property name="checkable">
+     <bool>true</bool>
+    </property>
+    <attribute name="buttonGroup">
+     <string notr="true">buttonGroup_auto_parking_top</string>
+    </attribute>
+   </widget>
+   <widget class="QPushButton" name="pushButton_customized_parking">
+    <property name="geometry">
+     <rect>
+      <x>706</x>
+      <y>108</y>
+      <width>349</width>
+      <height>53</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Customized parking</string>
+    </property>
+    <property name="checkable">
+     <bool>true</bool>
+    </property>
+    <attribute name="buttonGroup">
+     <string notr="true">buttonGroup_auto_parking_top</string>
+    </attribute>
+   </widget>
+   <widget class="QPushButton" name="pushButton_suspend_resume_withdraw_parking">
+    <property name="geometry">
+     <rect>
+      <x>1055</x>
+      <y>108</y>
+      <width>620</width>
+      <height>53</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Pause/Resume/Exit parking</string>
+    </property>
+    <property name="checkable">
+     <bool>true</bool>
+    </property>
+    <attribute name="buttonGroup">
+     <string notr="true">buttonGroup_auto_parking_top</string>
+    </attribute>
+   </widget>
+   <zorder>pushButton_parking_in</zorder>
+   <zorder>pushButton_parking_out</zorder>
+   <zorder>pushButton_customized_parking</zorder>
+   <zorder>pushButton_suspend_resume_withdraw_parking</zorder>
+   <zorder>label_highlight</zorder>
+  </widget>
+  <widget class="QWidget" name="widget_track_reversing_top" native="true">
+   <property name="geometry">
+    <rect>
+     <x>640</x>
+     <y>0</y>
+     <width>1920</width>
+     <height>187</height>
+    </rect>
+   </property>
+   <widget class="QPushButton" name="pushButton_track_reversing_tutorial">
+    <property name="geometry">
+     <rect>
+      <x>80</x>
+      <y>108</y>
+      <width>400</width>
+      <height>53</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Track reversing</string>
+    </property>
+    <property name="checkable">
+     <bool>true</bool>
+    </property>
+    <attribute name="buttonGroup">
+     <string notr="true">buttonGroup_track_reversing_top</string>
+    </attribute>
+   </widget>
+   <widget class="QPushButton" name="pushButton_suspend_resume_withdraw_reverse">
+    <property name="geometry">
+     <rect>
+      <x>480</x>
+      <y>108</y>
+      <width>620</width>
+      <height>53</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Pause/Resume/exit reversing</string>
+    </property>
+    <property name="checkable">
+     <bool>true</bool>
+    </property>
+    <attribute name="buttonGroup">
+     <string notr="true">buttonGroup_track_reversing_top</string>
+    </attribute>
+   </widget>
+  </widget>
+  <widget class="QLabel" name="label_auto_parking_base">
+   <property name="geometry">
+    <rect>
+     <x>48</x>
+     <y>242</y>
+     <width>524</width>
+     <height>136</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_track_reversing_base">
+   <property name="geometry">
+    <rect>
+     <x>48</x>
+     <y>402</y>
+     <width>524</width>
+     <height>136</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_highlight_bottom">
+   <property name="geometry">
+    <rect>
+     <x>640</x>
+     <y>180</y>
+     <width>1920</width>
+     <height>9</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_highlight">
+   <property name="geometry">
+    <rect>
+     <x>718</x>
+     <y>178</y>
+     <width>317</width>
+     <height>8</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+   <property name="pixmap">
+    <pixmap resource="pngs.qrc">:/pngs/apa_tutorial_highlight.png</pixmap>
+   </property>
+  </widget>
+  <zorder>scrollArea</zorder>
+  <zorder>widget_track_reversing_top</zorder>
+  <zorder>widget_auto_parking_top</zorder>
+  <zorder>label_highlight_bottom</zorder>
+  <zorder>label_left_base</zorder>
+  <zorder>label_track_reversing_base</zorder>
+  <zorder>label_auto_parking_base</zorder>
+  <zorder>pushButton_back</zorder>
+  <zorder>label_parking_tutorial</zorder>
+  <zorder>pushButton_auto_parking</zorder>
+  <zorder>label_auto_parking_icon</zorder>
+  <zorder>label_auto_parking_text</zorder>
+  <zorder>pushButton_track_reversing</zorder>
+  <zorder>label_track_reversing_icon</zorder>
+  <zorder>label_track_reversing_text</zorder>
+  <zorder>label_highlight</zorder>
+ </widget>
+ <resources>
+  <include location="pngs.qrc"/>
+ </resources>
+ <connections/>
+ <buttongroups>
+  <buttongroup name="buttonGroup_auto_parking_top"/>
+  <buttongroup name="buttonGroup_left"/>
+  <buttongroup name="buttonGroup_track_reversing_top"/>
+ </buttongroups>
+</ui>

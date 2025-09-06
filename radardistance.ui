@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>RadarDistance</class>
+ <widget class="QWidget" name="RadarDistance">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>712</width>
+    <height>1124</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <widget class="QLabel" name="label_front_danger_base">
+   <property name="geometry">
+    <rect>
+     <x>296</x>
+     <y>100</y>
+     <width>120</width>
+     <height>68</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background:#F24949;
+border-radius:16px;</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_front_dist">
+   <property name="geometry">
+    <rect>
+     <x>310</x>
+     <y>180</y>
+     <width>360</width>
+     <height>68</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">font-size:36px;
+color:white</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_front_danger_txt">
+   <property name="geometry">
+    <rect>
+     <x>320</x>
+     <y>95</y>
+     <width>80</width>
+     <height>68</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">font-size:36px;
+color:white;
+Qt::AlignCenter;</string>
+   </property>
+   <property name="text">
+    <string>停止</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_rear_danger_base">
+   <property name="geometry">
+    <rect>
+     <x>296</x>
+     <y>976</y>
+     <width>120</width>
+     <height>68</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background:#F24949;
+border-radius:16px;</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_rear_danger_txt">
+   <property name="geometry">
+    <rect>
+     <x>320</x>
+     <y>976</y>
+     <width>80</width>
+     <height>68</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">font-size:36px;
+color:white</string>
+   </property>
+   <property name="text">
+    <string>停止</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_rear_dist">
+   <property name="geometry">
+    <rect>
+     <x>310</x>
+     <y>878</y>
+     <width>360</width>
+     <height>68</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">font-size:36px;
+color:white</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QLabel" name="lab_view_type">
+   <property name="geometry">
+    <rect>
+     <x>196</x>
+     <y>0</y>
+     <width>320</width>
+     <height>90</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QLabel" name="lab_view_type_txt">
+   <property name="geometry">
+    <rect>
+     <x>196</x>
+     <y>0</y>
+     <width>320</width>
+     <height>90</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

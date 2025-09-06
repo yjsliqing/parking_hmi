@@ -1,0 +1,730 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>ApaDialogWidget</class>
+ <widget class="QWidget" name="ApaDialogWidget">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1440</width>
+    <height>1920</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true"/>
+  </property>
+  <widget class="QStackedWidget" name="stackedWidget">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1440</width>
+     <height>1920</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true"/>
+   </property>
+   <property name="currentIndex">
+    <number>1</number>
+   </property>
+   <widget class="QWidget" name="page_abort_image">
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <widget class="QLabel" name="lab_base">
+     <property name="geometry">
+      <rect>
+       <x>222</x>
+       <y>694</y>
+       <width>995</width>
+       <height>544</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="wordWrap">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="lab_icon">
+     <property name="geometry">
+      <rect>
+       <x>634</x>
+       <y>760</y>
+       <width>172</width>
+       <height>123</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QLabel" name="lab_tips">
+     <property name="geometry">
+      <rect>
+       <x>288</x>
+       <y>931</y>
+       <width>864</width>
+       <height>60</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>26</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+     <property name="wordWrap">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="btn_ensure">
+     <property name="geometry">
+      <rect>
+       <x>521</x>
+       <y>1062</y>
+       <width>397</width>
+       <height>98</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>26</pointsize>
+      </font>
+     </property>
+     <property name="focusPolicy">
+      <enum>Qt::NoFocus</enum>
+     </property>
+     <property name="text">
+      <string>确认</string>
+     </property>
+     <property name="checkable">
+      <bool>true</bool>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QWidget" name="page_warnning">
+    <widget class="QLabel" name="lab_base_warn">
+     <property name="geometry">
+      <rect>
+       <x>72</x>
+       <y>414</y>
+       <width>1296</width>
+       <height>1102</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>30</pointsize>
+      </font>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QLabel" name="lab_title">
+     <property name="geometry">
+      <rect>
+       <x>572</x>
+       <y>483</y>
+       <width>296</width>
+       <height>56</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>26</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>免责声明</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+    <widget class="QLabel" name="lab_words_1">
+     <property name="geometry">
+      <rect>
+       <x>130</x>
+       <y>750</y>
+       <width>1152</width>
+       <height>527</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font/>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;1、在您使用泊车辅助系统功能之前,请您仔细阅读《用户手册》相关章节和本免责声明。&lt;/p&gt;&lt;p&gt;2、本系统不能免除用户准确评估交通情况和找车位情况的自身责任。由于存在使用限制,并非在所有情况下系统均可自动做出适当反应。有发生事故的风险时,需要用户观察交通情况并有效接管。&lt;/p&gt;&lt;p&gt;3、您应知晓泊车辅助系统为辅助驾驶员进行泊车的系统, 驾驶员仍为操作主体, 应具备符合准驾车型的有效驾驶执照, 并遵守国家及地方交通安全法规, 负责整个泊车过程的安全。&lt;/p&gt;&lt;p&gt;4、您应保持高度注意力观察车辆周围的障碍物、行人、车辆等潜在威胁,以防事故发生。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+     </property>
+     <property name="wordWrap">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="btn_accept">
+     <property name="geometry">
+      <rect>
+       <x>145</x>
+       <y>1337</y>
+       <width>544</width>
+       <height>100</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>31</pointsize>
+      </font>
+     </property>
+     <property name="focusPolicy">
+      <enum>Qt::NoFocus</enum>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string>接受</string>
+     </property>
+     <property name="checkable">
+      <bool>true</bool>
+     </property>
+     <property name="checked">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="btn_reject">
+     <property name="geometry">
+      <rect>
+       <x>750</x>
+       <y>1337</y>
+       <width>544</width>
+       <height>100</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>31</pointsize>
+      </font>
+     </property>
+     <property name="focusPolicy">
+      <enum>Qt::NoFocus</enum>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string>不接受</string>
+     </property>
+     <property name="checkable">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_tanchuang">
+     <property name="geometry">
+      <rect>
+       <x>144</x>
+       <y>599</y>
+       <width>1152</width>
+       <height>120</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_disclaimer_popup">
+     <property name="geometry">
+      <rect>
+       <x>289</x>
+       <y>631</y>
+       <width>1000</width>
+       <height>56</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string>免责声明弹窗</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="btn_set_disclaimer">
+     <property name="geometry">
+      <rect>
+       <x>168</x>
+       <y>611</y>
+       <width>94</width>
+       <height>96</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="checkable">
+      <bool>true</bool>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QWidget" name="page_confirm_exit">
+    <widget class="QLabel" name="lab_exit_background">
+     <property name="geometry">
+      <rect>
+       <x>222</x>
+       <y>694</y>
+       <width>995</width>
+       <height>544</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QLabel" name="lab_exit_txt">
+     <property name="geometry">
+      <rect>
+       <x>230</x>
+       <y>853</y>
+       <width>980</width>
+       <height>56</height>
+      </rect>
+     </property>
+     <property name="layoutDirection">
+      <enum>Qt::LeftToRight</enum>
+     </property>
+     <property name="text">
+      <string>请确认是否退出泊车？</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+     <property name="wordWrap">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="btn_confirm_exit">
+     <property name="geometry">
+      <rect>
+       <x>288</x>
+       <y>1062</y>
+       <width>402</width>
+       <height>98</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>确认</string>
+     </property>
+     <property name="checkable">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="btn_cannel_exit">
+     <property name="geometry">
+      <rect>
+       <x>761</x>
+       <y>1062</y>
+       <width>402</width>
+       <height>98</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>取消</string>
+     </property>
+     <property name="checkable">
+      <bool>true</bool>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QWidget" name="page_car_head">
+    <widget class="QLabel" name="lab_carhead_bground">
+     <property name="geometry">
+      <rect>
+       <x>72</x>
+       <y>415</y>
+       <width>1296</width>
+       <height>1102</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QLabel" name="lab_carhead_warnhit">
+     <property name="geometry">
+      <rect>
+       <x>320</x>
+       <y>483</y>
+       <width>800</width>
+       <height>56</height>
+      </rect>
+     </property>
+     <property name="layoutDirection">
+      <enum>Qt::LeftToRight</enum>
+     </property>
+     <property name="text">
+      <string>车头泊入风险提示</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+     <property name="wordWrap">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="lab_carhead_txt">
+     <property name="geometry">
+      <rect>
+       <x>200</x>
+       <y>581</y>
+       <width>1040</width>
+       <height>56</height>
+      </rect>
+     </property>
+     <property name="layoutDirection">
+      <enum>Qt::LeftToRight</enum>
+     </property>
+     <property name="text">
+      <string>可能存在轮档剐蹭风险,是否确认车头泊入?</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+     <property name="wordWrap">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="btn_carhead_confirm">
+     <property name="geometry">
+      <rect>
+       <x>145</x>
+       <y>1337</y>
+       <width>544</width>
+       <height>100</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>确认</string>
+     </property>
+     <property name="checkable">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="btn_carhead_cannel">
+     <property name="geometry">
+      <rect>
+       <x>750</x>
+       <y>1337</y>
+       <width>544</width>
+       <height>100</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>取消</string>
+     </property>
+     <property name="checkable">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="lab_carhead_picture">
+     <property name="geometry">
+      <rect>
+       <x>204</x>
+       <y>630</y>
+       <width>1032</width>
+       <height>664</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QWidget" name="page_rpa_totuial">
+    <widget class="QLabel" name="lab_rpa_totuial_bground">
+     <property name="geometry">
+      <rect>
+       <x>71</x>
+       <y>414</y>
+       <width>1296</width>
+       <height>1102</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QLabel" name="lab_key_remote_park_txt">
+     <property name="geometry">
+      <rect>
+       <x>220</x>
+       <y>483</y>
+       <width>1000</width>
+       <height>56</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string>请下车使用遥控钥匙遥控泊车</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+     <property name="wordWrap">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="btn_confirm_txt">
+     <property name="geometry">
+      <rect>
+       <x>145</x>
+       <y>1337</y>
+       <width>544</width>
+       <height>100</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string>确认</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="btn_cancel_txt">
+     <property name="geometry">
+      <rect>
+       <x>750</x>
+       <y>1337</y>
+       <width>544</width>
+       <height>100</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string>取消</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="lab_remote_picture_1">
+     <property name="geometry">
+      <rect>
+       <x>94</x>
+       <y>597</y>
+       <width>307</width>
+       <height>407</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QLabel" name="lab_remote_picture_2">
+     <property name="geometry">
+      <rect>
+       <x>409</x>
+       <y>597</y>
+       <width>307</width>
+       <height>407</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+    <widget class="QLabel" name="lab_remote_picture_3">
+     <property name="geometry">
+      <rect>
+       <x>724</x>
+       <y>597</y>
+       <width>307</width>
+       <height>407</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+    <widget class="QLabel" name="lab_remote_picture_4">
+     <property name="geometry">
+      <rect>
+       <x>1039</x>
+       <y>597</y>
+       <width>307</width>
+       <height>407</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+     <property name="wordWrap">
+      <bool>false</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="lab_picture_1_txt">
+     <property name="geometry">
+      <rect>
+       <x>148</x>
+       <y>904</y>
+       <width>199</width>
+       <height>56</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>消防栓、消防阀等</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+     <property name="wordWrap">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="lab_picture_2_txt">
+     <property name="geometry">
+      <rect>
+       <x>473</x>
+       <y>904</y>
+       <width>180</width>
+       <height>56</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>花坛、水泥墩等</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+     <property name="wordWrap">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="lab_picture_3_txt">
+     <property name="geometry">
+      <rect>
+       <x>764</x>
+       <y>904</y>
+       <width>228</width>
+       <height>56</height>
+      </rect>
+     </property>
+     <property name="layoutDirection">
+      <enum>Qt::RightToLeft</enum>
+     </property>
+     <property name="text">
+      <string>向下的台阶、沟渠等</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+     <property name="wordWrap">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="lab_picture_4_txt">
+     <property name="geometry">
+      <rect>
+       <x>1085</x>
+       <y>904</y>
+       <width>216</width>
+       <height>56</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>车把手、充电线等</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+     <property name="wordWrap">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="lab_remote_warn_remind_txt">
+     <property name="geometry">
+      <rect>
+       <x>155</x>
+       <y>1029</y>
+       <width>1140</width>
+       <height>128</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>请车内所有人带好随身物品下车,与车辆保持安全距离,确保车位内无障碍物,泊车时注意观察车辆周围环境,保持车辆始终在可视范围内,部分场景可能存在剐蹭风险,包括但不限于以上场景。</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+     <property name="wordWrap">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="lab_no_remind_txt">
+     <property name="geometry">
+      <rect>
+       <x>233</x>
+       <y>1197</y>
+       <width>1007</width>
+       <height>56</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>下次不再提醒</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="btn_no_remind">
+     <property name="geometry">
+      <rect>
+       <x>157</x>
+       <y>1202</y>
+       <width>44</width>
+       <height>44</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="checkable">
+      <bool>true</bool>
+     </property>
+    </widget>
+   </widget>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
